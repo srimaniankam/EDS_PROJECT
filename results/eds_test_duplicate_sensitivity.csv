@@ -1,0 +1,5 @@
+Model,Evaluation,Samples,Recall (%),FPR (%),FP,FN
+LightGBM — all features,All test rows,26499,99.8133631952221,0.7326007326007326,96,25
+LightGBM — all features,Distinct feature vectors,26497,99.8133353244232,0.7326007326007326,96,25
+LightGBM — gain 50,All test rows,26499,99.73124300111982,0.7631257631257631,100,36
+LightGBM — gain 50,Distinct feature vectors,26497,99.73120286716942,0.7631257631257631,100,36
